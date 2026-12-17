@@ -1,0 +1,30 @@
+name: 词库增补 / 专业新词建议
+description: 提议补充缺失的中文专业词、时代新词或英文科技/金融缩写（也欢迎直接对 dicts/ 提 PR）
+labels: ["dictionary"]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: 所属领域
+      options:
+        - 计算机 / 软件工程 / 运维
+        - 区块链
+        - AI / 大模型 / 芯片 / 智能汽车
+        - 金融投资 / 美股 / 量化 / 财会
+        - 商务办公 / 研发协作 / 公文
+        - 法律法务 / 合规合同
+        - 医疗健康 / 自然科学
+        - 日常口语 / 现代生活 / 成语
+        - 英文科技/品牌缩写（如 Kubernetes / RLHF）
+    validations:
+      required: true
+  - type: textarea
+    id: words
+    attributes:
+      label: 建议补充的词条（每行一条）
+      description: 中文词可附带拼音（ü 写作 v）；也可以直接列词条名称
+      placeholder: |
+        限频	xian'pin
+        助记词	zhu'ji'ci
+    validations:
+      required: true

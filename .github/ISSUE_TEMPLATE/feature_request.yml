@@ -1,0 +1,11 @@
+name: 功能建议
+description: 提出新功能或体验改进建议（遵循纯离线、轻量、零打扰原则）
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 需求描述与使用场景
+      description: 请说明希望解决什么打字痛点，以及你在什么平台上使用
+    validations:
+      required: true

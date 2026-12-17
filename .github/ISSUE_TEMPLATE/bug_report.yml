@@ -1,0 +1,37 @@
+name: Bug 反馈 / 应用兼容问题
+description: 反馈崩溃、候选异常、快捷键冲突或特定应用/系统兼容性问题
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 11 / 10 (x64 / x86)
+        - Windows 11 (ARM64)
+        - macOS (Apple Silicon M 系列)
+        - macOS (Intel)
+        - Linux (Ubuntu / Debian / .deb)
+        - Linux (Fedora / RHEL / openEuler / .rpm)
+        - 国产 Linux (银河麒麟 / 统信 UOS)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 蓝胖输入法版本号
+      placeholder: 例如 v1.0.31
+    validations:
+      required: true
+  - type: input
+    id: host_app
+    attributes:
+      label: 触发问题的宿主软件 / 桌面环境
+      placeholder: 例如 VS Code / 微信 / Word / GNOME Wayland + IBus / KDE + Fcitx5
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤与现象
+      description: 请尽量给出具体按键顺序、当前设置（全拼/双拼）以及预期与实际结果
+    validations:
+      required: true
